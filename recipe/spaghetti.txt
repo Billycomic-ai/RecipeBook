@@ -1,2 +1,2 @@
- change 15 minutes to 20 minutes
+ change 10 minutes to 20 minutes
 
